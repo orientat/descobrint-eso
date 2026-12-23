@@ -74,6 +74,9 @@ nav ul{grid-auto-rows:1fr;align-items:stretch}nav li{min-width:0}nav a{height:10
 #materies .hour-badge{max-width:none;justify-self:end;align-self:center;white-space:nowrap;font-size:1rem;padding:8px 11px;display:inline-flex;align-items:baseline;gap:5px}
 #materies .hour-badge .hour-number{font-size:1.35em;font-weight:800;line-height:1.05}
 @media(max-width:620px){#materies .subject-list li{grid-template-columns:minmax(0,1fr);gap:8px}#materies .hour-badge{justify-self:end;max-width:100%;white-space:normal}#materies .subject-list li>div{grid-template-columns:50px minmax(0,1fr);column-gap:9px}#materies .subject-list .detail-pictogram{width:50px;height:50px}}
+/* Alinea les preguntes amb una reserva de dues línies per al títol en escriptori. */
+@media(min-width:621px){.section[aria-labelledby="temes-h"] .card-link h3{line-height:1.3;min-block-size:2.6em}.section[aria-labelledby="temes-h"] .card-link p{align-self:start}}
+@media(max-width:620px){.section[aria-labelledby="temes-h"] .card-link h3{min-block-size:0}}
 </style>
 </head>
 <body>
