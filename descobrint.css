@@ -388,3 +388,7 @@ body:not(.contrast) #horari .week-table .choice{background:#f7f8fa}
 body:not(.contrast) #horari .week-table .schedule-event :is(td,th){background:#fff7e7}
 body:not(.contrast) #horari .week-table .social{background:#fcf1f3}
 body:not(.contrast) #horari .week-table .art{background:#f1f4fb}
+
+/* Desplaçament suau dels indicadors de sessions cap a l'esquerra. */
+#materies .subject-list .hour-badge{justify-self:start;margin-inline-start:clamp(0px,3vw,40px);max-width:calc(100% - clamp(0px,3vw,40px))}
+@media(max-width:620px){#materies .subject-list .hour-badge{margin-inline-start:0;max-width:100%}}
