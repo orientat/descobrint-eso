@@ -102,3 +102,93 @@ body.contrast .page-return:hover{background:#fff;color:#000}
 
 /* Reproductors naturals de Mariam: accessibles, sense reproducció automàtica. */
 .natural-audio{border:2px solid var(--line);border-radius:16px;background:var(--soft);padding:14px 16px;margin:16px 0}.natural-audio h3{margin:0;color:var(--accent);font-size:1.13em}.natural-audio p{margin:5px 0 8px}.natural-audio audio{display:block;width:min(100%,520px);height:54px}.natural-audio .audio-help{font-size:.87em;margin-bottom:0}.natural-audio audio:focus-visible{outline:3px solid var(--accent);outline-offset:3px}body.contrast .natural-audio{border-color:#ffdf49}body.contrast .natural-audio audio{outline:2px solid #ffdf49}
+
+/* Portada lleugera i paleta temàtica accessible (24-12-2026). */
+.home-page .hero{background:var(--paper);color:var(--ink);border:0;border-radius:0;padding:24px 12px 30px;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(16px,4vw,48px)}
+.home-page .hero h1{color:var(--accent);font-size:clamp(2rem,4.7vw,3.35rem);line-height:1.13;letter-spacing:-.025em;margin:0 0 15px}
+.home-page .hero h1::after{content:"";display:block;width:74px;height:4px;background:var(--accent2);border-radius:4px;margin-top:12px}
+.home-page .hero p{color:var(--ink);line-height:1.55}
+.home-page .hero .hero-phrase{color:var(--accent);font-size:1.17em;line-height:1.45}
+.home-page .hero svg{display:block;width:100%;max-width:390px;overflow:visible}
+.home-page .hero svg>rect:first-of-type{fill:transparent}
+.home-page .hero svg>circle{fill:#dab9cd}
+.home-page .hero svg>path:nth-of-type(2){stroke:#e8c9da}
+.home-page .access{background:var(--paper);border:1px solid var(--line);margin:14px 0 22px}
+.home-page #temes ul{gap:12px;margin:0 0 24px}
+.home-page #temes a{min-height:110px;border:1px solid var(--topic-line,var(--line));background:var(--topic-bg,var(--soft));color:var(--topic-ink,var(--accent));padding:14px 10px;border-radius:14px;box-shadow:none}
+.home-page #temes a .picto{background:#fff;margin-bottom:8px}
+.home-page #temes a .nav-label{overflow-wrap:normal;line-height:1.3}
+.home-page #temes a:focus-visible,.home-page .card-link:focus-visible{outline-offset:3px}
+.home-page .section[aria-labelledby="temes-h"]{padding:24px 0;border:0;border-top:1px solid var(--line);border-radius:0}
+.home-page .section[aria-labelledby="temes-h"] .grid{gap:12px}
+.home-page .section[aria-labelledby="temes-h"] .grid>.card{background:var(--topic-bg,var(--soft));border:1px solid var(--topic-line,var(--line));border-left:4px solid var(--topic-ink,var(--accent));padding:16px 13px;border-radius:14px}
+.home-page .section[aria-labelledby="temes-h"] .card-link h3,.home-page .section[aria-labelledby="temes-h"] .card-link .more{color:var(--topic-ink,var(--accent))}
+.home-page .section[aria-labelledby="temes-h"] .card-link h3{overflow-wrap:normal;hyphens:auto}
+.home-page .section[aria-labelledby="temes-h"] .card-link p{overflow-wrap:normal}
+.home-page .section[aria-labelledby="temes-h"] .natural-audio{border:1px solid var(--line);background:var(--paper)}
+.home-page .section[aria-labelledby="temes-h"] .summary-text{background:var(--paper)}
+.home-page .motiva{border:1px solid var(--line);background:var(--soft)}
+.home-page .source-note{border-top:1px solid var(--line);color:var(--ink);font-size:.92em;line-height:1.55;margin:22px 0 0;padding:15px 0}
+.home-page .source-note a{font-weight:bold}
+body:not(.contrast).home-page #temes li:has(a[href="materies.html"]),body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="materies.html"]){--topic-bg:#e4f2ff;--topic-ink:#245780;--topic-line:#9bc4e5}
+body:not(.contrast).topic-page:has(.topic-detail#materies){--soft:#e4f2ff;--line:#9bc4e5;--topic-ink:#245780}
+body:not(.contrast).home-page #temes li:has(a[href="horari.html"]),body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="horari.html"]){--topic-bg:#e8f5e1;--topic-ink:#3e6946;--topic-line:#a9c999}
+body:not(.contrast).topic-page:has(.topic-detail#horari){--soft:#e8f5e1;--line:#a9c999;--topic-ink:#3e6946}
+body:not(.contrast).home-page #temes li:has(a[href="institut.html"]),body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="institut.html"]){--topic-bg:#ffebe2;--topic-ink:#854932;--topic-line:#e0b29e}
+body:not(.contrast).topic-page:has(.topic-detail#institut){--soft:#ffebe2;--line:#e0b29e;--topic-ink:#854932}
+body:not(.contrast).home-page #temes li:has(a[href="persones.html"]),body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="persones.html"]){--topic-bg:#f0eafa;--topic-ink:#644185;--topic-line:#b6a2d0}
+body:not(.contrast).topic-page:has(.topic-detail#persones){--soft:#f0eafa;--line:#b6a2d0;--topic-ink:#644185}
+body:not(.contrast).home-page #temes li:has(a[href="rutines.html"]),body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="rutines.html"]){--topic-bg:#fff5d9;--topic-ink:#735419;--topic-line:#dcc181}
+body:not(.contrast).topic-page:has(.topic-detail#rutines){--soft:#fff5d9;--line:#dcc181;--topic-ink:#735419}
+body:not(.contrast).home-page #temes li:has(a[href="dubtes.html"]),body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="dubtes.html"]){--topic-bg:#fce4f0;--topic-ink:#8a365c;--topic-line:#daa0bc}
+body:not(.contrast).topic-page:has(.topic-detail#dubtes){--soft:#fce4f0;--line:#daa0bc;--topic-ink:#8a365c}
+.home-page.contrast .hero{background:#000;color:#fff;border:0}
+.home-page.contrast .hero h1,.home-page.contrast .hero .hero-phrase{color:#ffdf49}
+.home-page.contrast .hero p{color:#fff}
+.home-page.contrast .hero svg>rect:first-of-type{fill:#fff}
+.home-page.contrast .hero svg{outline:2px solid #fff}
+@media(min-width:621px) and (max-width:850px){.home-page .section[aria-labelledby="temes-h"] .card-link{grid-template-columns:minmax(0,2.7rem) minmax(0,1fr);column-gap:8px}}
+@media(max-width:620px){
+ .home-page .hero{grid-template-columns:minmax(0,1fr);text-align:left;padding:14px 2px 20px;gap:12px}
+ .home-page .hero h1{font-size:clamp(1.95rem,7.8vw,2.7rem)}
+ .home-page .hero .hero-phrase{font-size:1.12em}
+ .home-page .hero svg{width:min(90%,315px);max-width:100%;justify-self:center}
+ .home-page #temes ul{gap:8px}
+ .home-page #temes a{min-height:106px;padding:12px 8px}
+ .home-page #temes a .nav-label{overflow-wrap:anywhere}
+ .home-page .section[aria-labelledby="temes-h"]{padding:20px 0}
+ .home-page .section[aria-labelledby="temes-h"] .grid{grid-template-columns:minmax(0,1fr)}
+ .home-page .section[aria-labelledby="temes-h"] .card-link{grid-template-columns:3.5rem minmax(0,1fr)}
+ .home-page .section[aria-labelledby="temes-h"] .card-link .more{grid-column:2;min-height:28px}
+ .home-page .source-note{overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){.home-page .card{transition:none!important;transform:none!important}}
+
+/* Composició de la referència: capçalera blanca, franja de marca suau i targetes horitzontals. */
+.home-page header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.home-page header>.logo,.home-page header>.hero{grid-column:1/-1}
+.home-page header>.brand{background:#f8e9f0;padding:10px 12px;text-align:center;align-self:stretch;display:grid;place-items:center}
+.home-page header>.brand+div{background:#f8e9f0;margin:0!important;padding:5px 12px}
+.home-page .hero h1::after{width:clamp(100px,42%,240px);height:4px;background:#a65277}
+.home-page .hero .hero-phrase{background:#fae3ee;border-radius:10px;padding:5px 9px;width:fit-content}
+.home-page #temes a{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center;justify-content:stretch;min-height:96px;text-align:left}
+.home-page #temes a .picto{margin:0;width:3.3rem;height:3.3rem;background:transparent}
+.home-page #temes a .nav-label{display:block;color:var(--accent);line-height:1.26;font-size:1.1em}
+.home-page .section[aria-labelledby="temes-h"] .card-link h3,.home-page .section[aria-labelledby="temes-h"] .card-link .more{color:var(--accent)}
+.home-page .section[aria-labelledby="temes-h"] .card-link .picto{background:transparent}
+.home-page.contrast header>.brand,.home-page.contrast header>.brand+div{background:#000}
+.home-page.contrast .hero .hero-phrase{background:#101010;color:#ffdf49}
+.home-page.contrast #temes a .picto,.home-page.contrast .section[aria-labelledby="temes-h"] .card-link .picto{background:#fff}
+@media(min-width:850px){.home-page .access{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:12px 15px}.home-page .access h2{flex:1;margin:0}.home-page .access #stat{width:100%;margin:0;font-size:.85em}}
+@media(max-width:620px){.home-page header{display:flex;flex-direction:column;align-items:stretch}.home-page header>.brand+div{text-align:center!important}.home-page #temes a{display:flex;flex-direction:column;text-align:center;justify-content:center;gap:5px}.home-page #temes a .picto{width:2.9rem;height:2.9rem}.home-page #temes a .nav-label{text-align:center;font-size:.95em}.home-page .hero h1::after{margin-top:9px}}
+
+/* Subpàgines: mateix color del tema, títols granat i seccions ordenades. */
+.topic-page .topic-title{padding:9px 0 15px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.topic-page .topic-title h1::after{content:"";display:block;width:60px;height:3px;border-radius:4px;background:var(--accent2);margin-top:11px}
+.topic-page .topic-detail .subindex{padding:13px 15px}
+.topic-page .topic-detail .natural-audio{border-width:1px;background:var(--paper)}
+.topic-page .topic-detail h2{margin-top:24px}
+.topic-page .topic-detail .subindex h2,.topic-page .topic-detail .natural-audio h2{margin-top:0}
+.topic-page .topic-detail .card,.topic-page .topic-detail .space-detail{border-left-color:var(--topic-ink,var(--accent))}
+.topic-page .topic-detail .callout,.topic-page .topic-detail .routine-check,.topic-page .topic-detail .subject-game{border-left-color:var(--topic-ink,var(--accent))}
+.topic-page .topic-detail .summary-text{background:var(--paper)}
