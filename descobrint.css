@@ -272,3 +272,16 @@ html[lang="es"] .home-page .hero h1{font-size:clamp(2.3rem,4.7vw,4.12rem)}
 /* Blau més lleuger a Assignatures, coherent amb els altres colors pastel. */
 body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="materies.html"]){--topic-bg:#f0f5f9;--topic-ink:#658299;--topic-line:#c4d5e0}
 body:not(.contrast).topic-page:has(.topic-detail#materies),body:not(.contrast).topic-page .topic-detail#materies{--soft:#f0f5f9;--line:#c4d5e0;--topic-ink:#658299}
+
+/* Una sola targeta per a escoltar o llegir la benvinguda. */
+.home-page .section[aria-labelledby="temes-h"] .welcome-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:auto auto;gap:4px 22px;align-items:center;margin:16px 0 20px;padding:17px 18px}
+.home-page .welcome-card .welcome-info{grid-column:1;grid-row:1;min-width:0;align-self:start}
+.home-page .welcome-card .welcome-player{grid-column:2;grid-row:1/span 2;min-width:0;align-self:center}
+.home-page .welcome-card audio{width:100%;max-width:none;min-width:0;height:54px}
+.home-page .welcome-card .audio-help{font-size:.87em;line-height:1.4;margin:6px 0 0}
+.home-page .welcome-card .summary-text{grid-column:1;grid-row:2;margin:0;padding:0;border:0;border-radius:0;background:transparent;clear:none;min-width:0}
+.home-page .welcome-card .summary-text summary{min-height:44px;padding:8px 0;line-height:1.5;text-decoration:underline;text-underline-offset:.18em}
+.home-page .welcome-card .summary-text[open]{grid-column:1/-1;grid-row:2;border-top:1px solid var(--line);margin-top:12px;padding-top:7px}
+.home-page .welcome-card:has(.summary-text[open]) .welcome-player{grid-row:1}
+.home-page .welcome-card .summary-text p{margin:4px 0 5px}
+@media(max-width:720px){.home-page .section[aria-labelledby="temes-h"] .welcome-card{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:14px}.home-page .welcome-card .welcome-player{width:100%;align-self:stretch}.home-page .welcome-card .summary-text{border-top:1px solid var(--line);padding-top:2px}.home-page .welcome-card .summary-text[open]{margin-top:0}}
