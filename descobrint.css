@@ -223,3 +223,8 @@ html[lang="es"] .home-page .hero h1{font-size:clamp(2.1rem,4.35vw,3.8rem)}
 /* Benvinguda sense requadre: el missatge motivador destaca només per tipografia. */
 .home-page .hero .hero-phrase,.home-page.contrast .hero .hero-phrase{background:transparent;border:0;border-radius:0;padding:0;box-shadow:none;width:auto}
 .home-page .hero .hero-phrase{margin:11px 0 12px;color:var(--accent);font-weight:700}
+
+/* Títol principal encara més visible; escala pròpia per a la longitud en cada idioma. */
+.home-page .hero h1{font-size:clamp(2.55rem,5.55vw,4.55rem);line-height:1.07}
+html[lang="es"] .home-page .hero h1{font-size:clamp(2.3rem,4.7vw,4.12rem)}
+@media(max-width:720px){.home-page .hero h1{font-size:clamp(2.35rem,10.6vw,3.8rem)}html[lang="es"] .home-page .hero h1{font-size:clamp(2.2rem,9.5vw,3.5rem)}}
