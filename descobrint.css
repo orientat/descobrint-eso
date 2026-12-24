@@ -285,3 +285,6 @@ body:not(.contrast).topic-page:has(.topic-detail#materies),body:not(.contrast).t
 .home-page .welcome-card:has(.summary-text[open]) .welcome-player{grid-row:1}
 .home-page .welcome-card .summary-text p{margin:4px 0 5px}
 @media(max-width:720px){.home-page .section[aria-labelledby="temes-h"] .welcome-card{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:14px}.home-page .welcome-card .welcome-player{width:100%;align-self:stretch}.home-page .welcome-card .summary-text{border-top:1px solid var(--line);padding-top:2px}.home-page .welcome-card .summary-text[open]{margin-top:0}}
+
+/* Frases motivadores de portada sense fons ni requadre. */
+.home-page .section[aria-labelledby="nou"] .motiva,.home-page .section[aria-labelledby="temes-h"] .motiva{background:transparent;border:0;border-radius:0;padding:4px 0;box-shadow:none;margin:17px 0 0;text-align:center}
