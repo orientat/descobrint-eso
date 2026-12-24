@@ -231,3 +231,8 @@ html[lang="es"] .home-page .hero h1{font-size:clamp(2.3rem,4.7vw,4.12rem)}
 
 /* En castellà es reserva un poc més d'amplària perquè el títol llarg quede en una línia a l'ordinador. */
 @media(min-width:980px){html[lang="es"] .home-page .hero{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr)}html[lang="es"] .home-page .hero h1{letter-spacing:-.03em}}
+
+/* Franja d'Orienta't amb cantons arredonits i selector d'idioma integrat. */
+.home-page header>.brand{border-radius:14px 0 0 14px}
+.home-page header>.brand+div{border-radius:0 14px 14px 0}
+@media(max-width:620px){.home-page header>.brand{border-radius:14px 14px 0 0}.home-page header>.brand+div{border-radius:0 0 14px 14px}}
