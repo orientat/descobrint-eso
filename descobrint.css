@@ -332,3 +332,10 @@ body.contrast .subject-chart .chart-series.liked .chart-fill,body.contrast .subj
 .natural-audio.welcome-card:has(.summary-text[open]) .welcome-player{grid-row:1}
 .natural-audio.welcome-card .summary-text p{margin:4px 0 5px}
 @media(max-width:720px){.natural-audio.welcome-card{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:14px}.natural-audio.welcome-card .welcome-player{width:100%;align-self:stretch}.natural-audio.welcome-card .summary-text{border-top:1px solid var(--line);padding-top:2px}.natural-audio.welcome-card .summary-text[open]{margin-top:0}}
+
+/* Activitats: un mateix codi visual groc pastel, com el bloc de 30 sessions. */
+body:not(.contrast) :is(.subject-game,.routine-check,.mini-game,.challenge-item,.challenge-progress,.challenge-finish),
+body:not(.contrast) .topic-detail :is(.subject-game,.routine-check,.mini-game){--accent:#805419;--soft:#fff7e7;--line:#ead3a5;background:var(--soft);border-color:var(--line)}
+body:not(.contrast) .topic-page .topic-detail :is(.subject-game,.routine-check,.mini-game){border-left-color:var(--accent)}
+body:not(.contrast) .challenge-item.solved{border-color:#277241}
+body:not(.contrast) .challenge-item .challenge-choices button{background:var(--paper)}
