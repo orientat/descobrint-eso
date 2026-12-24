@@ -288,3 +288,9 @@ body:not(.contrast).topic-page:has(.topic-detail#materies),body:not(.contrast).t
 
 /* Frases motivadores de portada sense fons ni requadre. */
 .home-page .section[aria-labelledby="nou"] .motiva,.home-page .section[aria-labelledby="temes-h"] .motiva{background:transparent;border:0;border-radius:0;padding:4px 0;box-shadow:none;margin:17px 0 0;text-align:center}
+
+/* Matèries: dues columnes de targetes, amb lectura còmoda en pantalles estretes. */
+#materies .subject-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#materies .subject-list li{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto;align-items:start;gap:8px;min-width:0}
+#materies .subject-list .hour-badge{justify-self:end;align-self:end;max-width:100%;white-space:normal}
+@media(max-width:620px){#materies .subject-list{grid-template-columns:1fr}}
