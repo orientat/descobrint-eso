@@ -392,3 +392,9 @@ body:not(.contrast) #horari .week-table .art{background:#f1f4fb}
 /* Desplaçament suau dels indicadors de sessions cap a l'esquerra. */
 #materies .subject-list .hour-badge{justify-self:start;margin-inline-start:clamp(0px,3vw,40px);max-width:calc(100% - clamp(0px,3vw,40px))}
 @media(max-width:620px){#materies .subject-list .hour-badge{margin-inline-start:0;max-width:100%}}
+
+/* Activitats: un toc de crema pràcticament blanc, amb contrast llegible. */
+body:not(.contrast) :is(.subject-game,.routine-check,.mini-game,.challenge-item,.challenge-progress,.challenge-finish),
+body:not(.contrast) .topic-detail :is(.subject-game,.routine-check,.mini-game){--accent:#76552f;--soft:#fffdf9;--line:#e6ded1;background:var(--soft);border-color:var(--line)}
+body:not(.contrast) .topic-page .topic-detail :is(.subject-game,.routine-check,.mini-game){border-left-color:#e6ded1}
+body:not(.contrast) .challenge-item.solved{border-color:#277241}
