@@ -398,3 +398,12 @@ body:not(.contrast) :is(.subject-game,.routine-check,.mini-game,.challenge-item,
 body:not(.contrast) .topic-detail :is(.subject-game,.routine-check,.mini-game){--accent:#76552f;--soft:#fffdf9;--line:#e6ded1;background:var(--soft);border-color:var(--line)}
 body:not(.contrast) .topic-page .topic-detail :is(.subject-game,.routine-check,.mini-game){border-left-color:#e6ded1}
 body:not(.contrast) .challenge-item.solved{border-color:#277241}
+
+/* Índex d'anticipació integrat en la navegació superior, sense fons. */
+.topic-page .top-navigation{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 20px;margin:12px 0}
+.topic-page .top-navigation .page-actions{margin:0;flex:0 1 auto;min-width:0}
+.topic-page .top-navigation .subindex{background:transparent;border:0;border-radius:0;padding:0;margin:0;flex:1 1 300px;min-width:0}
+.topic-page .top-navigation .subindex-title{font-size:.92em;margin:0 0 5px;text-align:right}
+.topic-page .top-navigation .subindex ul{justify-content:flex-end;gap:6px}
+.topic-page .top-navigation .subindex a{background:transparent;min-height:44px}
+@media(max-width:700px){.topic-page .top-navigation{gap:10px;margin:10px 0}.topic-page .top-navigation .subindex{flex:1 1 100%}.topic-page .top-navigation .subindex-title{text-align:left}.topic-page .top-navigation .subindex ul{justify-content:flex-start}}
