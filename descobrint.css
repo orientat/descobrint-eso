@@ -319,3 +319,16 @@ body.contrast .subject-chart{--chart-known:#ffe05a;--chart-liked:#7edcff}
 body.contrast .subject-chart .chart-series.liked .chart-fill,body.contrast .subject-chart .chart-swatch.liked{background:repeating-linear-gradient(45deg,#7edcff 0 5px,#173b56 5px 8px)}
 @media(max-width:620px){.subject-chart{padding:10px;--chart-gap:5px}.subject-chart .chart-axis,.subject-chart .chart-row{grid-template-columns:minmax(0,1fr);gap:5px}.subject-chart .chart-axis-label{text-align:left}.subject-chart .chart-row{padding:10px 0}.subject-chart .chart-track{height:19px}}
 @media(prefers-reduced-motion:reduce){.subject-chart .chart-fill{transition:none}}
+
+/* Àudio i resum escrit: mateix bloc a totes les pàgines. */
+.natural-audio.welcome-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:auto auto;gap:4px 22px;align-items:center;margin:16px 0 20px;padding:17px 18px}
+.natural-audio.welcome-card .welcome-info{grid-column:1;grid-row:1;min-width:0;align-self:start}
+.natural-audio.welcome-card .welcome-player{grid-column:2;grid-row:1/span 2;min-width:0;align-self:center}
+.natural-audio.welcome-card audio{width:100%;max-width:none;min-width:0;height:54px}
+.natural-audio.welcome-card .audio-help{font-size:.87em;line-height:1.4;margin:6px 0 0}
+.natural-audio.welcome-card .summary-text{grid-column:1;grid-row:2;margin:0;padding:0;border:0;border-radius:0;background:transparent;clear:none;min-width:0}
+.natural-audio.welcome-card .summary-text summary{min-height:44px;padding:8px 0;line-height:1.5;text-decoration:underline;text-underline-offset:.18em}
+.natural-audio.welcome-card .summary-text[open]{grid-column:1/-1;grid-row:2;border-top:1px solid var(--line);margin-top:12px;padding-top:7px}
+.natural-audio.welcome-card:has(.summary-text[open]) .welcome-player{grid-row:1}
+.natural-audio.welcome-card .summary-text p{margin:4px 0 5px}
+@media(max-width:720px){.natural-audio.welcome-card{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:14px}.natural-audio.welcome-card .welcome-player{width:100%;align-self:stretch}.natural-audio.welcome-card .summary-text{border-top:1px solid var(--line);padding-top:2px}.natural-audio.welcome-card .summary-text[open]{margin-top:0}}
