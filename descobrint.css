@@ -243,3 +243,15 @@ html[lang="es"] .home-page .hero h1{font-size:clamp(2.3rem,4.7vw,4.12rem)}
 @media(min-width:621px) and (max-width:850px){.home-page #temes a{display:flex;flex-direction:column;justify-content:center;text-align:center;gap:8px;min-height:142px}.home-page #temes a .nav-label{overflow-wrap:anywhere}.home-page #temes a .picto{width:5rem;height:5rem}}
 @media(max-width:620px){.home-page #temes a{min-height:154px;gap:8px}.home-page #temes a .picto{width:5.5rem;height:5.5rem}}
 .home-page.contrast #temes a .picto{padding:3px}
+
+/* Equilibri vertical: títol i les dues frases alineats amb la il·lustració. */
+@media(min-width:980px){
+ .home-page .hero{grid-template-columns:minmax(0,1.34fr) minmax(0,.66fr);gap:22px;align-items:center}
+ .home-page .hero-copy{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;min-width:0;padding:7px 0}
+ .home-page .hero h1{font-size:clamp(3.2rem,5.9vw,5rem);line-height:1.04;margin:0 0 12px}
+ .home-page .hero h1::after{margin-top:14px}
+ .home-page .hero-copy p:first-of-type{font-size:1.23em;margin:0 0 10px}
+ .home-page .hero-copy p.hero-phrase{font-size:1.16em;margin:0;color:var(--accent);line-height:1.4}
+ html[lang="es"] .home-page .hero{grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr)}
+ html[lang="es"] .home-page .hero h1{font-size:clamp(2.8rem,4.95vw,4.25rem);letter-spacing:-.03em}
+}
