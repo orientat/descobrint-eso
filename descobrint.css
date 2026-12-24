@@ -207,3 +207,15 @@ body:not(.contrast).topic-page .topic-detail#dubtes{--soft:#fce4f0;--line:#daa0b
 .home-page.contrast #temes a .picto{padding:3px}
 @media(max-width:620px){.home-page #temes a{min-height:128px;padding:12px 8px;gap:7px}.home-page #temes a .picto{width:4.15rem;height:4.15rem}}
 @media(min-width:621px) and (max-width:850px){.home-page #temes a{gap:8px}.home-page #temes a .picto{width:3.8rem;height:3.8rem}}
+
+/* Més pes al títol i una lectura escalonada de les tres idees de benvinguda. */
+.home-page .hero{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(16px,3vw,34px)}
+.home-page .hero h1{font-size:clamp(2.35rem,4.9vw,4rem);line-height:1.08;letter-spacing:-.025em;text-wrap:balance;margin:0 0 18px}
+html[lang="es"] .home-page .hero h1{font-size:clamp(2.1rem,4.35vw,3.8rem)}
+.home-page .hero h1::after{margin-top:14px;width:clamp(106px,45%,260px)}
+.home-page .hero-copy p{margin:0;line-height:1.44}
+.home-page .hero-copy p:first-of-type{font-size:1.15em;color:var(--ink);margin-bottom:13px}
+.home-page .hero .hero-phrase{font-size:1.12em;line-height:1.4;margin:0 0 13px;padding:8px 11px;background:#fae3ee}
+.home-page .hero-copy p:last-child{font-size:1.03em;margin:0;color:var(--ink)}
+.home-page.contrast .hero .hero-phrase{background:#101010;color:#ffdf49}
+@media(max-width:720px){.home-page .hero{grid-template-columns:minmax(0,1fr);gap:14px}.home-page .hero h1{font-size:clamp(2.12rem,9.3vw,3.35rem)}html[lang="es"] .home-page .hero h1{font-size:clamp(2rem,8.5vw,3.05rem)}.home-page .hero-copy p:first-of-type{font-size:1.05em}.home-page .hero .hero-phrase{font-size:1em}.home-page .hero-copy p:last-child{font-size:1em}.home-page .hero h1::after{margin-top:10px}.home-page .hero svg{width:min(90%,315px)}}
