@@ -407,3 +407,17 @@ body:not(.contrast) .challenge-item.solved{border-color:#277241}
 .topic-page .top-navigation .subindex ul{justify-content:flex-end;gap:6px}
 .topic-page .top-navigation .subindex a{background:transparent;min-height:44px}
 @media(max-width:700px){.topic-page .top-navigation{gap:10px;margin:10px 0}.topic-page .top-navigation .subindex{flex:1 1 100%}.topic-page .top-navigation .subindex-title{text-align:left}.topic-page .top-navigation .subindex ul{justify-content:flex-start}}
+
+/* Paleta pastel equilibrada: color visible i suau en totes les temàtiques. */
+body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="materies.html"]){--topic-bg:#f1f5f9}
+body:not(.contrast).topic-page:has(.topic-detail#materies),body:not(.contrast).topic-page .topic-detail#materies{--soft:#f1f5f9}
+body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="horari.html"]){--topic-bg:#eef6eb}
+body:not(.contrast).topic-page:has(.topic-detail#horari),body:not(.contrast).topic-page .topic-detail#horari{--soft:#eef6eb}
+body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="institut.html"]){--topic-bg:#fff1ea}
+body:not(.contrast).topic-page:has(.topic-detail#espais),body:not(.contrast).topic-page .topic-detail#espais{--soft:#f2f5fb}
+body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="persones.html"]){--topic-bg:#f4eff9}
+body:not(.contrast).topic-page:has(.topic-detail#persones),body:not(.contrast).topic-page .topic-detail#persones{--soft:#f4eff9}
+body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="rutines.html"]){--topic-bg:#fff8e9}
+body:not(.contrast).topic-page:has(.topic-detail#rutines),body:not(.contrast).topic-page .topic-detail#rutines{--soft:#fff8e9}
+body:not(.contrast).home-page .section[aria-labelledby="temes-h"] .card:has(a[href="dubtes.html"]){--topic-bg:#fceef4}
+body:not(.contrast).topic-page:has(.topic-detail#dubtes),body:not(.contrast).topic-page .topic-detail#dubtes{--soft:#fceef4}
