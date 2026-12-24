@@ -358,3 +358,19 @@ body:not(.contrast) .challenge-item .challenge-choices button{background:var(--p
 body.contrast .column-chart .column-fill{background:#ffdf49}
 @media(max-width:620px){.column-chart{padding:10px}.column-chart .column-plot{min-width:calc(38px + var(--visible-cols,1)*76px);gap:4px}.column-chart .column-bars{gap:7px}.column-chart .column-name{font-size:.82em}}
 @media(prefers-reduced-motion:reduce){.column-chart .column-fill{transition:none}}
+
+/* Horari: base neutra, només subtils matisos per famílies de matèries. */
+body:not(.contrast) #horari .stat-tile{background:#f7faf6;border-color:#dbe5d8}
+body:not(.contrast) #horari .schedule-scroll{border-color:#dce1e4}
+body:not(.contrast) #horari .week-table{--line:#dce1e4;--soft:#f7f7f8}
+body:not(.contrast) #horari .week-table caption,body:not(.contrast) #horari .week-table thead th{background:#f3f4f5}
+body:not(.contrast) #horari .week-table tbody th{background:#f8f8f9}
+body:not(.contrast) #horari .week-table .schedule-event td{background:#faf9fa}
+body:not(.contrast) #horari .week-table .schedule-event:nth-child(5) :is(td,th){background:#fff7e7}
+body:not(.contrast) #horari .week-table .language{background:#f5f9fd}
+body:not(.contrast) #horari .week-table .math{background:#f8f5fb}
+body:not(.contrast) #horari .week-table .science{background:#f5faf5}
+body:not(.contrast) #horari .week-table .social{background:#fffbf5}
+body:not(.contrast) #horari .week-table .sport{background:#f4fafb}
+body:not(.contrast) #horari .week-table .art{background:#fffbf5}
+body:not(.contrast) #horari .week-table .choice{background:#f7f8fa}
