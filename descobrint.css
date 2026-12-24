@@ -192,3 +192,11 @@ body:not(.contrast).topic-page:has(.topic-detail#dubtes){--soft:#fce4f0;--line:#
 .topic-page .topic-detail .card,.topic-page .topic-detail .space-detail{border-left-color:var(--topic-ink,var(--accent))}
 .topic-page .topic-detail .callout,.topic-page .topic-detail .routine-check,.topic-page .topic-detail .subject-game{border-left-color:var(--topic-ink,var(--accent))}
 .topic-page .topic-detail .summary-text{background:var(--paper)}
+
+/* Cada subpàgina hereta exactament el color de la seua targeta en els dos idiomes. */
+body:not(.contrast).topic-page .topic-detail#materies{--soft:#e4f2ff;--line:#9bc4e5;--accent:#6d2548;--accent2:#a65277;--topic-ink:#245780}
+body:not(.contrast).topic-page .topic-detail#horari{--soft:#e8f5e1;--line:#a9c999;--accent:#6d2548;--accent2:#a65277;--topic-ink:#3e6946}
+body:not(.contrast).topic-page .topic-detail#institut{--soft:#ffebe2;--line:#e0b29e;--accent:#6d2548;--accent2:#a65277;--topic-ink:#854932}
+body:not(.contrast).topic-page .topic-detail#persones{--soft:#f0eafa;--line:#b6a2d0;--accent:#6d2548;--accent2:#a65277;--topic-ink:#644185}
+body:not(.contrast).topic-page .topic-detail#rutines{--soft:#fff5d9;--line:#dcc181;--accent:#6d2548;--accent2:#a65277;--topic-ink:#735419}
+body:not(.contrast).topic-page .topic-detail#dubtes{--soft:#fce4f0;--line:#daa0bc;--accent:#6d2548;--accent2:#a65277;--topic-ink:#8a365c}
