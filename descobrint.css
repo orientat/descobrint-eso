@@ -294,3 +294,28 @@ body:not(.contrast).topic-page:has(.topic-detail#materies),body:not(.contrast).t
 #materies .subject-list li{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto;align-items:start;gap:8px;min-width:0}
 #materies .subject-list .hour-badge{justify-self:end;align-self:end;max-width:100%;white-space:normal}
 @media(max-width:620px){#materies .subject-list{grid-template-columns:1fr}}
+
+/* Gràfic de barres agrupades: recompte anònim de les matèries. */
+.subject-chart{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0;--chart-known:#286690;--chart-liked:#a43b72;--chart-label: minmax(0, 29%);--chart-gap:14px}
+.subject-chart .chart-legend{display:flex;flex-wrap:wrap;gap:12px 22px;margin:0 0 15px;font-weight:bold}
+.subject-chart .chart-key{display:inline-flex;align-items:center;gap:7px}
+.subject-chart .chart-swatch{display:inline-block;width:17px;height:17px;border-radius:3px;background:var(--chart-known)}
+.subject-chart .chart-swatch.liked{background:var(--chart-liked)}
+.subject-chart .chart-axis,.subject-chart .chart-row{display:grid;grid-template-columns:var(--chart-label) minmax(0,1fr);column-gap:var(--chart-gap);align-items:center}
+.subject-chart .chart-axis{margin:0 0 6px;font-size:.81em;color:var(--ink)}
+.subject-chart .chart-axis-label{font-weight:bold;text-align:right}
+.subject-chart .chart-ticks{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:4px;margin-right:2.4em}
+.subject-chart .chart-list{list-style:none;padding:0;margin:0}
+.subject-chart .chart-row{padding:9px 0;border-bottom:1px solid var(--line)}
+.subject-chart .chart-row:last-child{border:0}
+.subject-chart .chart-name{font-weight:bold;color:var(--ink);line-height:1.3;overflow-wrap:anywhere}
+.subject-chart .chart-bars{display:grid;gap:5px}
+.subject-chart .chart-series{display:grid;grid-template-columns:minmax(0,1fr) 2em;align-items:center;gap:.4em}
+.subject-chart .chart-track{position:relative;height:21px;border-radius:4px;background:var(--soft);overflow:hidden;background-image:repeating-linear-gradient(to right,transparent 0,transparent calc(var(--chart-step,100%) - 1px),var(--line) calc(var(--chart-step,100%) - 1px),var(--line) var(--chart-step,100%))}
+.subject-chart .chart-fill{display:block;width:0;height:100%;border-radius:3px;background:var(--chart-known);transition:width .35s ease}
+.subject-chart .chart-series.liked .chart-fill{background:var(--chart-liked)}
+.subject-chart .chart-value{font-weight:bold;font-variant-numeric:tabular-nums;color:var(--ink);text-align:right}
+body.contrast .subject-chart{--chart-known:#ffe05a;--chart-liked:#7edcff}
+body.contrast .subject-chart .chart-series.liked .chart-fill,body.contrast .subject-chart .chart-swatch.liked{background:repeating-linear-gradient(45deg,#7edcff 0 5px,#173b56 5px 8px)}
+@media(max-width:620px){.subject-chart{padding:10px;--chart-gap:5px}.subject-chart .chart-axis,.subject-chart .chart-row{grid-template-columns:minmax(0,1fr);gap:5px}.subject-chart .chart-axis-label{text-align:left}.subject-chart .chart-row{padding:10px 0}.subject-chart .chart-track{height:19px}}
+@media(prefers-reduced-motion:reduce){.subject-chart .chart-fill{transition:none}}
