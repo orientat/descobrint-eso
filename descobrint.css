@@ -228,3 +228,6 @@ html[lang="es"] .home-page .hero h1{font-size:clamp(2.1rem,4.35vw,3.8rem)}
 .home-page .hero h1{font-size:clamp(2.55rem,5.55vw,4.55rem);line-height:1.07}
 html[lang="es"] .home-page .hero h1{font-size:clamp(2.3rem,4.7vw,4.12rem)}
 @media(max-width:720px){.home-page .hero h1{font-size:clamp(2.35rem,10.6vw,3.8rem)}html[lang="es"] .home-page .hero h1{font-size:clamp(2.2rem,9.5vw,3.5rem)}}
+
+/* En castellà es reserva un poc més d'amplària perquè el títol llarg quede en una línia a l'ordinador. */
+@media(min-width:980px){html[lang="es"] .home-page .hero{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr)}html[lang="es"] .home-page .hero h1{letter-spacing:-.03em}}
