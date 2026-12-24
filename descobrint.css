@@ -219,3 +219,7 @@ html[lang="es"] .home-page .hero h1{font-size:clamp(2.1rem,4.35vw,3.8rem)}
 .home-page .hero-copy p:last-child{font-size:1.03em;margin:0;color:var(--ink)}
 .home-page.contrast .hero .hero-phrase{background:#101010;color:#ffdf49}
 @media(max-width:720px){.home-page .hero{grid-template-columns:minmax(0,1fr);gap:14px}.home-page .hero h1{font-size:clamp(2.12rem,9.3vw,3.35rem)}html[lang="es"] .home-page .hero h1{font-size:clamp(2rem,8.5vw,3.05rem)}.home-page .hero-copy p:first-of-type{font-size:1.05em}.home-page .hero .hero-phrase{font-size:1em}.home-page .hero-copy p:last-child{font-size:1em}.home-page .hero h1::after{margin-top:10px}.home-page .hero svg{width:min(90%,315px)}}
+
+/* Benvinguda sense requadre: el missatge motivador destaca només per tipografia. */
+.home-page .hero .hero-phrase,.home-page.contrast .hero .hero-phrase{background:transparent;border:0;border-radius:0;padding:0;box-shadow:none;width:auto}
+.home-page .hero .hero-phrase{margin:11px 0 12px;color:var(--accent);font-weight:700}
