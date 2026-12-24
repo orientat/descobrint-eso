@@ -374,3 +374,12 @@ body:not(.contrast) #horari .week-table .social{background:#fffbf5}
 body:not(.contrast) #horari .week-table .sport{background:#f4fafb}
 body:not(.contrast) #horari .week-table .art{background:#fffbf5}
 body:not(.contrast) #horari .week-table .choice{background:#f7f8fa}
+
+/* Targetes de matèries: pictograma a tota l'alçada visual i sessions centrades. */
+#materies .subject-list li{grid-template-columns:clamp(76px,8vw,104px) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:13px;row-gap:5px;align-items:start}
+#materies .subject-list li>div{display:contents}
+#materies .subject-list .detail-pictogram{grid-column:1;grid-row:1/span 3;align-self:center;justify-self:center;width:100%;height:auto;max-height:108px;aspect-ratio:1;object-fit:contain}
+#materies .subject-list strong{grid-column:2;grid-row:1}
+#materies .subject-list p{grid-column:2;grid-row:2}
+#materies .subject-list .hour-badge{grid-column:2;grid-row:3;justify-self:center;align-self:end;margin-top:3px}
+@media(max-width:620px){#materies .subject-list li{grid-template-columns:78px minmax(0,1fr);column-gap:10px}#materies .subject-list .detail-pictogram{width:100%;height:auto;max-height:90px}}
