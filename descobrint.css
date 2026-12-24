@@ -383,3 +383,8 @@ body:not(.contrast) #horari .week-table .choice{background:#f7f8fa}
 #materies .subject-list p{grid-column:2;grid-row:2}
 #materies .subject-list .hour-badge{grid-column:2;grid-row:3;justify-self:center;align-self:end;margin-top:3px}
 @media(max-width:620px){#materies .subject-list li{grid-template-columns:78px minmax(0,1fr);column-gap:10px}#materies .subject-list .detail-pictogram{width:100%;height:auto;max-height:90px}}
+
+/* El groc identifica exclusivament els moments de canvi de la jornada. */
+body:not(.contrast) #horari .week-table .schedule-event :is(td,th){background:#fff7e7}
+body:not(.contrast) #horari .week-table .social{background:#fcf1f3}
+body:not(.contrast) #horari .week-table .art{background:#f1f4fb}
